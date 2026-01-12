@@ -49,6 +49,7 @@ nav {
 /* 暗底白字 */
 .top-banner,
 .new-item,
+footer,
 .order-form {
     color: #FFFFFF;
 }
@@ -102,6 +103,7 @@ nav {
     @media (max-width:1280px) {
         height: auto;
         background: linear-gradient(to right, #000000, #404040, #191919);
+        padding: 60px 12px;
     }
 }
 
@@ -129,10 +131,9 @@ nav {
     justify-content: center;
     flex-direction: column;
     gap: 32px;
-
 }
 
-.new-item-card-pic {
+.new-item-card-pic img {
     width: 416px;
     height: 458px;
     background-position: center;
@@ -141,7 +142,11 @@ nav {
     background-clip: border-box;
     overflow: hidden;
 
-    @media (max-width:1280px) {}
+    @media (max-width:1280px) {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
 }
 
 .order {
@@ -152,11 +157,11 @@ nav {
     justify-content: center;
     align-items: center;
     gap: 24px;
+    padding: 60px 11.5px;
 
     @media (max-width:1024px) {
         flex-direction: column;
         height: auto;
-        padding: 60px 12px;
     }
 }
 
@@ -198,7 +203,8 @@ nav {
 
         @media (max-width:1024px) {
             width: 100%;
-
+            height: auto;
+            aspect-ratio: 1 / 1;
         }
     }
 }
@@ -247,6 +253,7 @@ nav {
         border: 1.5px solid #FFFFFF;
         border-radius: 4px;
         margin-bottom: 24px;
+        color: #FFFFFF;
     }
 
     button {
@@ -270,4 +277,69 @@ nav {
 ::placeholder {
     color: #ACACAC;
     /* 放在嵌套失敗，所以拿出來寫 */
+}
+
+footer {
+    width: 100%;
+    height: 354px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    background-color: #000000;
+    padding: 0 12px;
+
+    @media (max-width:768px) {
+        align-items: flex-start;
+    }
+}
+
+.footer-icon-box {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    height: 24px;
+
+    @media (max-width:768px) {
+        justify-content: flex-start;
+    }
+}
+
+.footer-content-text {
+    display: flex;
+    gap: 24px;
+
+    li {
+        list-style: none;
+    }
+
+    @media (max-width:768px) {
+        padding: 24px 0 40px 0;
+    }
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width:768px) {
+        flex-direction: column;
+    }
+}
+
+.footer-box {
+    max-width: 1296px;
+    width: 100%;
+    height: 144px;
+
+
+    hr {
+        width: 100px;
+        margin: 48px auto;
+
+        @media (max-width:768px) {
+            display: none;
+        }
+    }
 }
